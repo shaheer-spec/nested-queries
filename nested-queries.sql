@@ -19,3 +19,15 @@ where productid = (select Productid
 					where productid = 34);
                     
 -- 4
+Select firstname, lastname
+from employees
+where EmployeeID = (Select employeeid
+					from orders
+                    where orderid = 10266);
+                    
+-- 5
+Select ContactName 
+From customers
+where customerid = (Select CustomerID
+					from orders
+                    where orderid = 10266);
